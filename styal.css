@@ -1,0 +1,413 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: sans-serif;
+  color: white;
+}
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+
+a {
+  text-decoration: none;
+  color: #696871;
+}
+
+body {
+  /* background: #2435a1; */
+  background: #f2f3f6;
+}
+.BODY2 {
+  background: #2538c9;
+  height: 600px;
+  position: relative;
+  padding: 50px 0px 150px 0px;
+  clip-path: polygon(0 0, 100% 0, 100% 90%, 75% 86%, 50% 90%, 25% 95%, 0 88%);
+
+  .header {
+    /* margin-top: 100px; */
+    display: flex;
+    gap: 400px;
+    align-items: center;
+    .Orto {
+      display: flex;
+      flex-direction: column;
+      .vectorr {
+        h1 {
+          font-weight: 900px;
+          font-size: 30px;
+          line-height: 32px;
+        }
+      }
+    }
+
+    .select {
+      display: flex;
+      gap: 100px;
+
+      select {
+        background: #2938c8;
+        font-weight: 700;
+        font-size: 14px;
+        line-height: 24px;
+        text-align: center;
+        border: none;
+        width: 147;
+        height: 24;
+        top: 56px;
+        left: 690px;
+      }
+
+      h5 {
+        font-weight: 700;
+        font-size: 14px;
+        line-height: 24px;
+        width: 94;
+        height: 24;
+        top: 56px;
+        left: 1211px;
+      }
+    }
+  }
+
+  .hero {
+    display: flex;
+    margin-top: 100px;
+    align-items: center;
+    justify-content: space-between;
+    .Keldibek {
+      display: flex;
+      flex-direction: column;
+      gap: 50px;
+
+      h1 {
+        font-weight: 700;
+        font-size: 48px;
+        line-height: 80px;
+      }
+
+      p {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 140%;
+      }
+
+      h3 {
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 100%;
+      }
+
+      .rightArrow {
+        display: flex;
+        gap: 10px;
+      }
+    }
+  }
+}
+
+.Vector {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.hero2 {
+  margin-top: 100px;
+  display: flex;
+  /* justify-content: space-around; */
+  align-items: center;
+  gap: 90px;
+
+  .KELDI {
+    background: #fc724d;
+    padding: 0px 30px 30px -0px;
+    display: flex;
+  }
+
+  .MEKTEP {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    h2 {
+      color: #000000;
+
+      font-weight: 700;
+      font-size: 24px;
+      line-height: 32px;
+    }
+
+    p {
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+      color: #000000;
+    }
+
+    .FOTO {
+      display: flex;
+      align-items: center;
+
+      .Okuu {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        h4 {
+          color: #252b42;
+          font-weight: 700;
+          font-size: 14px;
+          line-height: 24px;
+        }
+
+        h3 {
+          color: #1100d9;
+          font-weight: 500;
+          font-size: 22px;
+          line-height: 100%;
+        }
+      }
+    }
+  }
+}
+.TEXT {
+  display: flex;
+  flex-direction: column;
+
+  gap: 30px;
+  margin-top: 100px;
+
+  .text {
+    p {
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 163%;
+      color: #000000;
+    }
+  }
+
+  .BTT {
+    display: flex;
+    justify-content: center;
+    button {
+      color: #1100d9;
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 163%;
+      border-color: #1100d9;
+      border-radius: 10px;
+      padding: 10px 20px;
+    }
+  }
+}
+
+.hero3 {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  margin-top: 100px;
+  .teacher {
+    h2 {
+      color: #000000;
+      font-weight: 700;
+      font-size: 24px;
+      line-height: 32px;
+    }
+  }
+
+  .foto {
+    display: flex;
+    gap: 20px;
+
+    .kyrgyz {
+      h4 {
+        color: #000000;
+        font-weight: 600;
+        font-size: 18px;
+        line-height: 32px;
+      }
+
+      h6 {
+        color: #000000;
+        font-weight: 400;
+        font-size: 15px;
+        line-height: 32px;
+      }
+    }
+  }
+
+  .mission {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    h1 {
+      color: #000000;
+      font-weight: 700;
+      font-size: 24px;
+      line-height: 32px;
+    }
+
+    p {
+      color: #000000;
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 32px;
+    }
+  }
+
+  .gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    h1 {
+      color: #000000;
+      font-weight: 700;
+      font-size: 24px;
+      line-height: 32px;
+    }
+
+    .Image {
+      display: flex;
+      gap: 10px;
+
+      .windoys {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .HOLL {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+    }
+  }
+}
+
+.hero4 {
+  margin-top: 100px;
+  display: flex;
+  justify-content: space-between;
+  .CALL {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+
+    h1 {
+      font-weight: 700;
+      font-size: 24px;
+      line-height: 32px;
+
+      color: #252b42;
+    }
+
+    .forCall {
+      display: flex;
+
+      gap: 20px;
+      h3 {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 24px;
+
+        color: #252b42;
+      }
+    }
+
+    .PLACE {
+      display: flex;
+      gap: 20px;
+      h3 {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 40px;
+        color: #252b42;
+      }
+    }
+  }
+}
+
+.BODYfoot {
+  background: #2938c8;
+  color: #fff;
+  padding: 20px 0 30px;
+  clip-path: polygon(0 8%, 25% 0, 50% 3%, 75% 8%, 100% 0, 100% 100%, 0 100%);
+  margin-top: 100px;
+  .footer {
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    .mektepOrto {
+      .ORTO {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        .VECTOrr {
+          h1 {
+            font-weight: 100px;
+            font-size: 29px;
+            line-height: 32px;
+          }
+        }
+      }
+      .CALLfooter {
+        display: flex;
+        gap: 30px;
+        font-weight: 100;
+        font-size: 15px;
+        line-height: 30px;
+      }
+    }
+    .Tarmak {
+      display: flex;
+      justify-content: end;
+      gap: 370px;
+
+      h3 {
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 24px;
+        letter-spacing: 0.2px;
+      }
+
+      h4 {
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 24px;
+        letter-spacing: 0.2px;
+      }
+    }
+
+    .MOTION {
+      display: flex;
+      justify-content: space-between;
+      text-align: center;
+      h3 {
+        font-weight: 700;
+        font-size: 13px;
+        line-height: 32px;
+        letter-spacing: 0.1px;
+      }
+
+      .Devel {
+        display: flex;
+
+        .WEB {
+          h4 {
+            font-weight: 700;
+            font-size: 13px;
+            line-height: 32px;
+          }
+
+          h2 {
+            font-weight: 700;
+            font-size: 13px;
+            line-height: 32px;
+          }
+        }
+      }
+    }
+  }
+}
